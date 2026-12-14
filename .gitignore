@@ -1,0 +1,20 @@
+# Arquivos do sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporários
+*.tmp
+*.log
+__pycache__/
+node_modules/
+
+# Nunca versionar conteúdo protegido ou binários de jogos
+*.iso
+*.rom
+*.bin
+*.exe
+*.dll
+*.pak
+*.rpf
