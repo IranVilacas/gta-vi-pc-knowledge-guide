@@ -9,6 +9,7 @@ Projeto educacional em português para entender, com calma e sem atalhos ilegais
 - [Arquitetura e ports oficiais](docs/arquitetura-e-ports.md) — por que console e PC são plataformas diferentes e o que uma equipe faz ao criar um port oficial.
 - [Alternativas legais](docs/alternativas-legais.md) — como acompanhar anúncios oficiais, jogar nas plataformas suportadas e usar serviços oficiais quando disponíveis.
 - [Preparação do PC](docs/preparacao-pc.md) — checklist de hardware, armazenamento, controle, rede e drivers, sem inventar requisitos oficiais.
+- [Anti-golpe e notícias oficiais](docs/anti-golpe-e-noticias-oficiais.md) — como reconhecer downloads falsos, builds vazadas, phishing e como verificar fontes oficiais.
 - [Perguntas frequentes](docs/faq.md) — respostas curtas para dúvidas comuns.
 - [Como contribuir](CONTRIBUTING.md) — regras para manter o projeto útil e legal.
 - [Código de conduta](CODE_OF_CONDUCT.md) — convivência básica da comunidade.
